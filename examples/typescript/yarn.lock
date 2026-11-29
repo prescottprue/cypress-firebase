@@ -8304,9 +8304,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-cypress@npm:7.1.0":
-  version: 7.1.0
-  resolution: "eslint-plugin-cypress@npm:7.1.0"
+"eslint-plugin-cypress@npm:7.2.0":
+  version: 7.2.0
+  resolution: "eslint-plugin-cypress@npm:7.2.0"
   dependencies:
     globals: "npm:^17.14.0"
   peerDependencies:
@@ -8315,7 +8315,7 @@ __metadata:
   peerDependenciesMeta:
     "@typescript-eslint/parser":
       optional: true
-  checksum: 10c0/cdfee17e44180518a3256b6bc43d4d596d967d6f9035b0e6b46014e8d9f650e5eb406b429b0a88228b626515b3ddb3f95e5786eb288b685c3aedff5e09d5cf88
+  checksum: 10c0/a60b0b6e347035b2d5627e484db2da5edd82c0f9d696f3057ab52b0f9f5dcc0c04dcf2547b6554899c5c0a906030063bd3d34a42e42bde682a61d7e1651a517c
   languageName: node
   linkType: hard
 
@@ -17875,7 +17875,7 @@ __metadata:
     cypress: "npm:16.3.0"
     cypress-firebase: "npm:4.6.0"
     eslint-plugin-chai-friendly: "npm:0.8.0"
-    eslint-plugin-cypress: "npm:7.1.0"
+    eslint-plugin-cypress: "npm:7.2.0"
     firebase: "npm:12.19.0"
     firebase-admin: "npm:14.5.1"
     firebase-tools: "npm:15.37.0"
