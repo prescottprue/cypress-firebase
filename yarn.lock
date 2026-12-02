@@ -2096,12 +2096,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:24.19.2":
-  version: 24.19.2
-  resolution: "@types/node@npm:24.19.2"
+"@types/node@npm:24.19.3":
+  version: 24.19.3
+  resolution: "@types/node@npm:24.19.3"
   dependencies:
     undici-types: "npm:>=7.24.0 <7.24.7"
-  checksum: 10c0/b51a7f8854007ad579dffdd0633d8addbfeb2c97cceb380f2eba0ed163638ec52e17565385a6cc04d54ac4ff99c70c64aee68a4ca45b6128c035e828794e29c5
+  checksum: 10c0/f1074f4827f622406fefc7e96a7760a963f99a0771e029cff81d07fb642e1b06521ae66df49290aed6a38ce4c9d98d7fa45ac3431ca73556d2fbf3da905e39da
   languageName: node
   linkType: hard
 
@@ -3845,7 +3845,7 @@ __metadata:
     "@firebase/rules-unit-testing": "npm:5.0.2"
     "@size-limit/preset-small-lib": "npm:14.3.0"
     "@size-limit/webpack": "npm:14.3.0"
-    "@types/node": "npm:24.19.2"
+    "@types/node": "npm:24.19.3"
     "@vitest/coverage-v8": "npm:5.1.1"
     cypress: "npm:16.3.0"
     firebase: "npm:12.19.0"
