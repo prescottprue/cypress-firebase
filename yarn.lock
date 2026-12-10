@@ -3859,7 +3859,7 @@ __metadata:
     cypress: "npm:16.5.0"
     firebase: "npm:12.19.0"
     firebase-admin: "npm:14.5.1"
-    firebase-tools: "npm:15.37.0"
+    firebase-tools: "npm:15.38.0"
     husky: "npm:9.1.7"
     lint-staged: "npm:17.6.3"
     rimraf: "npm:6.1.4"
@@ -4698,9 +4698,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"firebase-tools@npm:15.37.0":
-  version: 15.37.0
-  resolution: "firebase-tools@npm:15.37.0"
+"firebase-tools@npm:15.38.0":
+  version: 15.38.0
+  resolution: "firebase-tools@npm:15.38.0"
   dependencies:
     "@electric-sql/pglite": "npm:^0.3.3"
     "@electric-sql/pglite-tools": "npm:^0.2.8"
@@ -4770,7 +4770,7 @@ __metadata:
     zod: "npm:^4.0.0"
   bin:
     firebase: lib/bin/firebase.js
-  checksum: 10c0/035b6ab2d227843bbee37bf069b5df0374084dea21c8bce91b2a91a3f4c5903a3c267d9028d45028b6751e1ccca107b90fbad4f2e1cd48a4c4486d08276f7704
+  checksum: 10c0/2685151c783a5caa492e8672c16773c923c49655e704b15325315471fb929f3987931a94216e3e26fc2b65905fdd8cca45c56c1f14f2dd191b2d2a16be8ecfd3
   languageName: node
   linkType: hard
 
