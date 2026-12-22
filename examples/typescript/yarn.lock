@@ -9240,9 +9240,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"firebase-tools@npm:15.39.0":
-  version: 15.39.0
-  resolution: "firebase-tools@npm:15.39.0"
+"firebase-tools@npm:15.40.0":
+  version: 15.40.0
+  resolution: "firebase-tools@npm:15.40.0"
   dependencies:
     "@electric-sql/pglite": "npm:^0.3.3"
     "@electric-sql/pglite-tools": "npm:^0.2.8"
@@ -9312,7 +9312,7 @@ __metadata:
     zod: "npm:^4.0.0"
   bin:
     firebase: lib/bin/firebase.js
-  checksum: 10c0/de794cb471340b2dcd2c473efd9f93d3ad9bcb59cd795fad999c2c4b2eae156416720937b59dde0811972e3e40bf0964f97980051ce636f15151269f8393318b
+  checksum: 10c0/4c729ad7cfc087a19518519e1694bad3c0a95e1eb9b421ccbc437b6f51394c91ca174afa7ba98d81cc9581e7b9f231a658ee0cb2771bbaa57692d85bc6fa9ac6
   languageName: node
   linkType: hard
 
@@ -17932,7 +17932,7 @@ __metadata:
     eslint-plugin-cypress: "npm:7.2.1"
     firebase: "npm:12.19.0"
     firebase-admin: "npm:14.6.0"
-    firebase-tools: "npm:15.39.0"
+    firebase-tools: "npm:15.40.0"
     react: "npm:19.3.1"
     react-dom: "npm:19.3.1"
     react-scripts: "npm:5.0.1"
