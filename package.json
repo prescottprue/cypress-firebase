@@ -36,7 +36,7 @@
     "@vitest/coverage-v8": "5.1.2",
     "cypress": "16.6.0",
     "firebase": "12.19.0",
-    "firebase-admin": "14.6.0",
+    "firebase-admin": "14.7.0",
     "firebase-tools": "15.40.0",
     "husky": "9.1.7",
     "lint-staged": "17.7.0",

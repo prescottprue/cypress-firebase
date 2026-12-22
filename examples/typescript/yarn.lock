@@ -9218,9 +9218,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"firebase-admin@npm:14.6.0":
-  version: 14.6.0
-  resolution: "firebase-admin@npm:14.6.0"
+"firebase-admin@npm:14.7.0":
+  version: 14.7.0
+  resolution: "firebase-admin@npm:14.7.0"
   dependencies:
     "@fastify/busboy": "npm:^3.0.0"
     "@firebase/database-compat": "npm:^2.1.4"
@@ -9236,7 +9236,7 @@ __metadata:
       optional: true
     "@google-cloud/storage":
       optional: true
-  checksum: 10c0/1cbb897080838693a374d764077bbdbdf21a40076a0bd20753d75baa7b9cd0f6d037380be04c4a95080a20d290f6d4661caf8fb387058dad1a79579724516d0b
+  checksum: 10c0/0ecd90dcdad1a7b391b6ea549fb61fcda01d20f919c9d6ca27f6ea8bd732e6891b99d4af6bed54e23a07556061680d4678c294f7d01f20286c209bff7e68fe76
   languageName: node
   linkType: hard
 
@@ -17931,7 +17931,7 @@ __metadata:
     eslint-plugin-chai-friendly: "npm:0.8.0"
     eslint-plugin-cypress: "npm:7.3.0"
     firebase: "npm:12.19.0"
-    firebase-admin: "npm:14.6.0"
+    firebase-admin: "npm:14.7.0"
     firebase-tools: "npm:15.40.0"
     react: "npm:19.3.1"
     react-dom: "npm:19.3.1"
