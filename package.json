@@ -39,7 +39,7 @@
     "firebase-admin": "14.7.0",
     "firebase-tools": "15.40.0",
     "husky": "9.1.7",
-    "lint-staged": "17.7.0",
+    "lint-staged": "17.7.1",
     "rimraf": "6.1.5",
     "size-limit": "14.3.0",
     "typescript": "7.1.2",
